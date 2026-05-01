@@ -4,7 +4,7 @@ Pixel Realm is the world's greatest gaming application, full of fun and extremel
 
 # Disclaimer
 
-Pixel Realm is a terminal based application, which makes it difficult to use. I only reccomend using Pixel Realm if you are an experienced programmer, or have a friend that has programming knowledge.
+Pixel Realm is only playable through running the raw code through a terminal, as I am too lazy to turn it into an app.
 
 # How to Use
 
